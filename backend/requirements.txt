@@ -1,0 +1,44 @@
+# ---------- Web framework ----------
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+
+# ---------- Config & validation ----------
+pydantic
+pydantic-settings
+python-dotenv
+
+# ---------- Database ----------
+sqlalchemy<2.1          # stay on stable 2.0.x; 2.1 is still beta as of Apr 2026
+alembic
+psycopg2-binary
+
+# ---------- Auth / Security ----------
+PyJWT                   # replaces unmaintained python-jose
+bcrypt                  # used directly; passlib is abandoned & breaks with bcrypt 5.x
+
+# ---------- Hugging Face / ML ----------
+torch
+transformers
+sentence-transformers
+accelerate
+huggingface-hub
+safetensors
+
+# ---------- Vector store ----------
+faiss-cpu
+numpy<2                 # many ML libs still pin <2; safer for now
+
+# ---------- File parsing ----------
+pypdf
+python-docx
+markdown
+
+# ---------- Utilities ----------
+tqdm
+requests
+
+# ---------- Dev / Testing ----------
+pytest
+httpx

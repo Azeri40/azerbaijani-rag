@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Chat - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Chat with Your Documents</h1>
+    <p class="muted">Answers are grounded in retrieved chunks from indexed files.</p>
+
+    <div class="row">
+        <label class="grow">
+            Document ID (optional)
+            <input id="chat-document-id" type="number" min="1" placeholder="e.g. 3" />
+        </label>
+        <button id="load-history" class="btn secondary" type="button">Load History</button>
+    </div>
+
+    <div id="chat-messages" class="chat-box" aria-live="polite"></div>
+
+    <form id="chat-form" class="row">
+        <label class="grow" for="chat-input">Message</label>
+        <input id="chat-input" class="grow" type="text" placeholder="Ask a question..." required />
+        <button class="btn" type="submit">Send</button>
+    </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/chat.js"></script>
+{% endblock %}

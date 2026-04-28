@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Dashboard</h1>
+    <p>Start by uploading documents, then ask questions in chat.</p>
+
+    <div class="actions">
+        <a class="btn" href="/upload">Upload Document</a>
+        <a class="btn secondary" href="/chat">Open Chat</a>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Quick Tips</h2>
+    <ul>
+        <li>Use specific questions for better retrieval quality.</li>
+        <li>Wait until document indexing is complete before chatting.</li>
+        <li>Document ID in chat can scope answers to one file.</li>
+    </ul>
+</section>
+{% endblock %}
+

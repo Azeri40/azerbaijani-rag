@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Register - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card auth-card">
+    <h1>Create Account</h1>
+    <p>Register to upload and query your private knowledge base.</p>
+
+    <form id="register-form" class="stack" autocomplete="on">
+        <label>
+            Username
+            <input type="text" name="username" required minlength="3" maxlength="50" />
+        </label>
+        <label>
+            Email
+            <input type="email" name="email" required />
+        </label>
+        <label>
+            Password
+            <input type="password" name="password" required minlength="8" />
+        </label>
+        <button class="btn" type="submit">Create Account</button>
+    </form>
+
+    <p class="muted">Already have an account? <a href="/login">Login</a>.</p>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/auth.js"></script>
+{% endblock %}
+

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Upload - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Upload Document</h1>
+    <p>Supported extensions depend on backend parser configuration.</p>
+
+    <form id="upload-form" class="stack" enctype="multipart/form-data">
+        <label>
+            Select file
+            <input id="upload-file" type="file" name="file" required />
+        </label>
+        <button class="btn" type="submit">Upload & Index</button>
+    </form>
+
+    <pre id="upload-result" class="result-box"></pre>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/upload.js"></script>
+{% endblock %}
+

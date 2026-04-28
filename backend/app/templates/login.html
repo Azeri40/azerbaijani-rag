@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Login - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card auth-card">
+    <h1>Login</h1>
+    <p>Sign in to access your documents and chat history.</p>
+
+    <form id="login-form" class="stack" autocomplete="on">
+        <label>
+            Email
+            <input type="email" name="email" required />
+        </label>
+        <label>
+            Password
+            <input type="password" name="password" required minlength="8" />
+        </label>
+        <button class="btn" type="submit">Login</button>
+    </form>
+
+    <p class="muted">No account? <a href="/register">Register here</a>.</p>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/auth.js"></script>
+{% endblock %}
+

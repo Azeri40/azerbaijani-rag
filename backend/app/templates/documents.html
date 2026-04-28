@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Documents - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="card">
+    <div class="row between">
+        <h1>Your Documents</h1>
+        <button id="refresh-documents" class="btn secondary" type="button">Refresh</button>
+    </div>
+
+    <table class="table" aria-label="Documents">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Filename</th>
+            <th>Type</th>
+            <th>Size</th>
+            <th>Indexed</th>
+            <th>Created</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="documents-body">
+        <tr><td colspan="7" class="muted">No data loaded yet.</td></tr>
+        </tbody>
+    </table>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/upload.js"></script>
+{% endblock %}
+

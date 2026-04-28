@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Azerbaijani RAG{% endblock %}
+
+{% block content %}
+<section class="hero card">
+    <h1>Ask Questions Over Your Own Documents</h1>
+    <p>
+        Upload documents, index them, and chat with grounded answers.
+        This app is optimized for Azerbaijani and multilingual retrieval.
+    </p>
+    <div class="actions">
+        <a class="btn" href="/register">Create Account</a>
+        <a class="btn secondary" href="/login">Sign In</a>
+        <a class="btn secondary" href="/chat">Open Chat</a>
+    </div>
+</section>
+
+<section class="card">
+    <h2>How it works</h2>
+    <ol>
+        <li>Upload a file in supported format.</li>
+        <li>The backend parses, chunks, and indexes your document.</li>
+        <li>You ask a question and get an answer with sources.</li>
+    </ol>
+</section>
+{% endblock %}
+
